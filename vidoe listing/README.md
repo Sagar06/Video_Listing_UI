@@ -1,16 +1,56 @@
-# React + Vite
+# PremiumTube - YouTube Style Video Listing
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, visually stunning video listing interface built with React and Vanilla CSS. This project demonstrates modern web design principles including glassmorphism, responsive grid layouts, and custom parsing for YouTube API data.
 
-Currently, two official plugins are available:
+![Preview Placeholder](https://via.placeholder.com/1200x600/0f0f0f/ffffff?text=PremiumTube+UI+Preview)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Dynamic Data Fetching**: Consumes the FreeAPI YouTube endpoint for real-time video data.
+- **YouTube Aesthetics**: Dark mode interface with a 1:1 match of modern YouTube's layout.
+- **Intelligent Parsing**: 
+  - Converts ISO 8601 durations (PT19M35S) to human-readable timestamps (19:35).
+  - Formats view counts (1.2M, 450K) and relative time (2 days ago).
+- **Responsive Design**: Fluid grid system that adapts from mobile phones to ultra-wide monitors.
+- **Skeleton Loading**: Premium loading experience with shimmering animation placeholders.
+- **Vanilla CSS**: Zero-dependency styling for maximum performance and design flexibility.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tech Stack
 
-## Expanding the ESLint configuration
+- **Framework**: [React 19](https://react.dev/)
+- **Build Tool**: [Vite 8](https://vitejs.dev/)
+- **Styling**: Vanilla CSS (Custom Properties, Flexbox, Grid)
+- **API**: [FreeAPI YouTube Public Endpoint](https://api.freeapi.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/
+│   ├── Header.jsx      # Top navigation and search
+│   ├── Sidebar.jsx     # Navigation sidebar
+│   ├── VideoCard.jsx   # Individual video display logic
+│   └── VideoGrid.jsx   # Responsive grid and skeletons
+├── utils/
+│   └── formatters.js   # Parsing and formatting logic
+├── App.jsx             # Main logic and data fetching
+└── index.css           # Global styles and design system
+```
+
